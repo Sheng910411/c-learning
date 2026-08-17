@@ -1,0 +1,5 @@
+# GCC build artifacts
+main
+*.o
+main.i
+main.s
